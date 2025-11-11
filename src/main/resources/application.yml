@@ -16,15 +16,6 @@ spring:
     oauth2:
       client:
         registration:
-          google:
-            client-id: 331600995707-0j7ni2uadh3g3g2lu54ok82ojs76obpt.apps.googleusercontent.com
-            client-secret: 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
-            scope: email,profile
-          github:
-            client-id: Ov23ligFOE6xKJzt6lrp
-            client-secret: 027223afa68fb34b1e4527bb7be0c032b6a753f7
-            scope: read:user,user:email
-
 app:
   jwt:
     secret: supersecretkey123supersecretkey123
